@@ -5,7 +5,7 @@ const MainHeader = () => {
 	return (
 		<header id='main-header'>
 			<div id='logo'>
-				<Link href='/'>My News App</Link>
+				<Link href='/'>NextNews</Link>
 			</div>
 			<nav>
 				<ul>
